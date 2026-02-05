@@ -1,0 +1,28 @@
+ WARN  Unsupported engine: wanted: {"node":">=24"} (current: {"node":"v20.19.2","pnpm":"10.27.0"})
+
+> dify-employee-web@1.12.0 dev /home/szs/dify/WEB2
+> next dev
+
+▲ Next.js 16.1.5 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.216.10.20:3000
+- Environments: .env.local
+- Experiments (use with caution):
+  ⨯ turbopackFileSystemCacheForDev
+
+✓ Starting...
+○ Compiling proxy ...
+✓ Ready in 7.5s
+○ Compiling /install ...
+ GET /install 200 in 54s (compile: 50s, proxy.ts: 231ms, render: 3.2s)
+⚠ Cross origin request detected from 10.216.10.20 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+○ Compiling /chat ...
+ GET /install 200 in 1522ms (compile: 1176ms, proxy.ts: 7ms, render: 340ms)
+ GET /chat 200 in 1502ms (compile: 1150ms, proxy.ts: 8ms, render: 344ms)
+ GET /install 200 in 1130ms (compile: 1059ms, proxy.ts: 13ms, render: 59ms)
+ GET /install 200 in 1034ms (compile: 991ms, proxy.ts: 10ms, render: 33ms)
+  Reload env: .env.local
+✓ Compiled in 58ms
+ ELIFECYCLE  Command failed.
+[?25h
